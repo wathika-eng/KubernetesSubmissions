@@ -1,0 +1,25 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: main-cli
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: main-cli
+  template:
+    metadata:
+      labels:
+        app: main-cli
+    spec:
+      containers:
+        - name: main-cli
+          image: main-cli:latest
+          imagePullPolicy: IfNotPresent
+          resources:
+            requests:
+              cpu: "10m"
+              memory: "16Mi"
+            limits:
+              cpu: "50m"
+              memory: "32Mi"
