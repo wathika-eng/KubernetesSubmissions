@@ -1,0 +1,6 @@
+➜  the_project git:(main) ✗ kubectl logs -f deployment/main-cli
+
+Found 2 pods, using pod/main-cli-75cd8684b4-p77zq
+2026-12-30T08:34:31.945Z: 01a2c616-2d89-7ed9-8aae-3cdf8c399480
+2026-12-30T08:34:36.946Z: 01a2c616-4112-7402-88cb-f68cf4d84dbc
+2026-12-30T08:34:41.940Z: 01a2c616-5494-78a6-8e3b-2d0d545f9518
